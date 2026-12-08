@@ -5,385 +5,416 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Уляна Бонцьо — психологиня та сексологиня</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700;800&amp;family=Commissioner:wght@400;500;600;700&amp;display=swap">
-<style>
-body{margin:0;background:#F6F3F1}
-a{color:#1C2433}a:hover{color:#C3261F}
-header a{color:#F6F3F1}header a:hover{color:#F08A62}
-input,select,textarea,button{font-family:inherit;font-size:16px}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.mq{animation:mq 55s linear infinite}
-@media (prefers-reduced-motion: reduce){.mq{animation:none}}
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div style="background: #F6F3F1; color: #1C2433; font-family: 'Commissioner', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="page">
 
-<section id="top" style="background: #1C2433; color: #F6F3F1; display: flex; flex-direction: column">
-<header style="width: 100%; max-width: 1376px; margin: 0 auto; padding: 22px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
-<a href="#top" aria-label="Уляна Бонцьо — на початок сторінки" style="display: inline-flex; align-items: center; gap: 12px; text-decoration: none">
+<section id="top" class="hero">
+<header class="site-header">
+<div class="site-header__inner">
+<a href="#top" class="logo" aria-label="Уляна Бонцьо — на початок сторінки">
 <svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path d="M20 4a16 16 0 1 1-9.2 29.1L4 36l2.6-7.1A16 16 0 0 1 20 4z" fill="#C3261F"></path><path d="M35 15l7 3.5-7 3.5z" fill="#F08A62"></path><circle cx="26" cy="13.5" r="2.2" fill="#FFFFFF"></circle><path d="M11 21c4 5 11 6 16 2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px">Уляна Бонцьо</span><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">психологиня · сексологиня</span></span>
+<span class="logo__text"><span class="logo__name">Уляна Бонцьо</span><span class="logo__tagline">психологиня · сексологиня</span></span>
 </a>
-<nav aria-label="Головне меню" style="display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: 15px; font-weight: 600">
-<a href="#dopomoga" style="text-decoration: none">Допомога</a>
-<a href="#formaty" style="text-decoration: none">Формати</a>
-<a href="#pro-mene" style="text-decoration: none">Про мене</a>
-<a href="#zaproshennya" style="text-decoration: none">Запросити</a>
-<a href="#ekspertnist" style="text-decoration: none">Експертність</a>
-<a href="#blog" style="text-decoration: none">Блог</a>
-<a href="#zapys" style="text-decoration: none">Контакти</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Відкрити меню"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+<div class="site-header__menu" id="site-menu">
+<nav class="nav" aria-label="Головне меню">
+<a href="#dopomoga" class="nav__link">Допомога</a>
+<a href="#formaty" class="nav__link">Формати</a>
+<a href="#pro-mene" class="nav__link">Про мене</a>
+<a href="#zaproshennya" class="nav__link">Запросити</a>
+<a href="#ekspertnist" class="nav__link">Експертність</a>
+<a href="#blog" class="nav__link">Блог</a>
+<a href="#zapys" class="nav__link">Контакти</a>
 </nav>
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #C3261F; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px">Записатися</a>
+<a href="#zapys" class="btn btn--sm btn--primary site-header__cta">Записатися</a>
+</div>
+</div>
 </header>
-<div style="position: relative; display: flex; flex-wrap: wrap; flex-direction: row-reverse; min-height: 780px">
-<div style="flex: 1 1 520px; min-width: 0; min-height: 640px; position: relative; overflow: hidden">
-<img src="img/hero-tablet.jpg" alt="Уляна Бонцьо з планшетом" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%">
+<div class="hero__inner">
+<div class="hero__media">
+<img src="img/hero-tablet.jpg" alt="Уляна Бонцьо з планшетом" class="hero__img">
 </div>
-<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 26px; padding: 56px clamp(24px, 5vw, 88px) 128px; box-sizing: border-box">
-<p style="margin: 0; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(246,243,241,0.4); font-size: 14px; font-weight: 600; letter-spacing: 0.04em"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #F08A62"></span>Харків · онлайн по всьому світу</p>
-<h1 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(42px, 5.6vw, 84px); line-height: 1; letter-spacing: -0.03em; color: #FFFFFF">Уляна Бонцьо</h1>
-<p style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 600; font-size: clamp(19px, 1.9vw, 26px); line-height: 1.3; color: #F08A62">Психологиня, сексологиня, спеціалістка з підтримки ментального здоровʼя</p>
-<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #D5DBE5">Працюю в інтегративному підході з дорослими, парами й групами. Відверто й без сорому говорю про тіло, сексуальність, стосунки та досвід війни — на консультаціях, тренінгах і лекціях.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; background: #C3261F; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px">Записатися на консультацію</a>
-<a href="#zaproshennya" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; border: 1.5px solid #F6F3F1; color: #F6F3F1; text-decoration: none; font-weight: 700; font-size: 16px; box-sizing: border-box">Запросити експертку</a>
+<div class="hero__content">
+<p class="hero__badge"><span class="hero__badge-dot" aria-hidden="true"></span>Харків · онлайн по всьому світу</p>
+<h1 class="hero__title">Уляна Бонцьо</h1>
+<p class="hero__subtitle">Психологиня, сексологиня, спеціалістка з підтримки ментального здоровʼя</p>
+<p class="hero__text">Працюю в інтегративному підході з дорослими, парами й групами. Відверто й без сорому говорю про тіло, сексуальність, стосунки та досвід війни — на консультаціях, тренінгах і лекціях.</p>
+<div class="actions">
+<a href="#zapys" class="btn btn--lg btn--primary hero__btn">Записатися на консультацію</a>
+<a href="#zaproshennya" class="btn btn--lg btn--outline-light hero__btn">Запросити експертку</a>
 </div>
 </div>
-<div role="region" aria-label="Теми, з якими я працюю" style="position: absolute; left: 0; right: 0; bottom: 0; overflow: hidden; padding: 16px 0; background: rgba(28,36,51,0.55); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid rgba(246,243,241,0.2); color: #FFFFFF">
-<div class="mq" style="display: flex; width: max-content">
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; font-family: 'Geologica', sans-serif; font-weight: 500; font-size: 18px; letter-spacing: 0.01em; white-space: nowrap">
-<li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Стосунки з військовими<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Підтримка близьких військових<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Досвід війни<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Тіло і сексуальність<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Секс-освіта<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">ІПСО і жорсткі новини<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Криза в парі<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Камінг-аут та ідентичність<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Тривога і вигорання<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Сексуальне виховання дітей<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Відновлення<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li>
+<div class="marquee" role="region" aria-label="Теми, з якими я працюю">
+<div class="marquee__track">
+<ul class="marquee__list">
+<li class="marquee__item">Стосунки з військовими<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Підтримка близьких військових<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Досвід війни<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Тіло і сексуальність<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Секс-освіта<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">ІПСО і жорсткі новини<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Криза в парі<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Камінг-аут та ідентичність<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Тривога і вигорання<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Сексуальне виховання дітей<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Відновлення<span class="marquee__dot" aria-hidden="true"></span></li>
 </ul>
-<ul aria-hidden="true" style="list-style: none; margin: 0; padding: 0; display: flex; font-family: 'Geologica', sans-serif; font-weight: 500; font-size: 18px; letter-spacing: 0.01em; white-space: nowrap">
-<li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Стосунки з військовими<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Підтримка близьких військових<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Досвід війни<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Тіло і сексуальність<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Секс-освіта<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">ІПСО і жорсткі новини<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Криза в парі<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Камінг-аут та ідентичність<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Тривога і вигорання<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Сексуальне виховання дітей<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li><li style="display: flex; align-items: center; gap: 24px; padding-right: 24px">Відновлення<span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #F08A62"></span></li>
+<ul class="marquee__list" aria-hidden="true">
+<li class="marquee__item">Стосунки з військовими<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Підтримка близьких військових<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Досвід війни<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Тіло і сексуальність<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Секс-освіта<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">ІПСО і жорсткі новини<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Криза в парі<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Камінг-аут та ідентичність<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Тривога і вигорання<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Сексуальне виховання дітей<span class="marquee__dot" aria-hidden="true"></span></li><li class="marquee__item">Відновлення<span class="marquee__dot" aria-hidden="true"></span></li>
 </ul>
 </div>
 </div>
 </div>
 </section>
 
-<section id="dopomoga" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 72px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 64px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C3261F">Сфери експертизи</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Чим я можу допомогти</h2>
+<section id="dopomoga" class="help">
+<div class="section-head">
+<div class="section-head__titles">
+<p class="eyebrow">Сфери експертизи</p>
+<h2 class="section-title">Чим я можу допомогти</h2>
 </div>
-<p style="flex: 1 1 360px; min-width: 0; margin: 0; color: #4A5163">Індивідуально, разом із партнером чи партнеркою або в групі. Без оцінок і без сорому — з будь-яким запитом.</p>
+<p class="help__lead">Індивідуально, разом із партнером чи партнеркою або в групі. Без оцінок і без сорому — з будь-яким запитом.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">01</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">Стосунки з військовими</h3>
-<p style="margin: 0; color: #4A5163">Як чекати, підтримувати й розуміти зміни близької людини, яка служить або повернулася додому.</p>
+<div class="card-grid">
+<article class="service-card">
+<span class="service-card__num">01</span>
+<h3 class="service-card__title">Стосунки з військовими</h3>
+<p class="service-card__text">Як чекати, підтримувати й розуміти зміни близької людини, яка служить або повернулася додому.</p>
 </article>
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">02</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">Досвід війни та відновлення</h3>
-<p style="margin: 0; color: #4A5163">Тривога, напруга, наслідки травматичних подій. ІПСО та жорсткі новини — як зберегти менталку.</p>
+<article class="service-card">
+<span class="service-card__num">02</span>
+<h3 class="service-card__title">Досвід війни та відновлення</h3>
+<p class="service-card__text">Тривога, напруга, наслідки травматичних подій. ІПСО та жорсткі новини — як зберегти менталку.</p>
 </article>
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">03</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">Тіло та сексуальність</h3>
-<p style="margin: 0; color: #4A5163">Бажання й лібідо, сексуальні труднощі, тиск, сором і прийняття свого тіла.</p>
+<article class="service-card">
+<span class="service-card__num">03</span>
+<h3 class="service-card__title">Тіло та сексуальність</h3>
+<p class="service-card__text">Бажання й лібідо, сексуальні труднощі, тиск, сором і прийняття свого тіла.</p>
 </article>
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">04</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">Стосунки й пари</h3>
-<p style="margin: 0; color: #4A5163">Криза, ревнощі, довіра, різні потреби й різні сексуальні темпи в парі.</p>
+<article class="service-card">
+<span class="service-card__num">04</span>
+<h3 class="service-card__title">Стосунки й пари</h3>
+<p class="service-card__text">Криза, ревнощі, довіра, різні потреби й різні сексуальні темпи в парі.</p>
 </article>
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">05</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">ЛГБТ-friendly підтримка</h3>
-<p style="margin: 0; color: #4A5163">Ідентичність, камінг-аут, стосунки — у безпечному просторі, без пояснень «з нуля».</p>
+<article class="service-card">
+<span class="service-card__num">05</span>
+<h3 class="service-card__title">ЛГБТ-friendly підтримка</h3>
+<p class="service-card__text">Ідентичність, камінг-аут, стосунки — у безпечному просторі, без пояснень «з нуля».</p>
 </article>
-<article style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F">06</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25">Секс-освіта для батьків</h3>
-<p style="margin: 0; color: #4A5163">Як говорити з дітьми про тіло, межі й безпеку — відповідно до віку і без паніки.</p>
+<article class="service-card">
+<span class="service-card__num">06</span>
+<h3 class="service-card__title">Секс-освіта для батьків</h3>
+<p class="service-card__text">Як говорити з дітьми про тіло, межі й безпеку — відповідно до віку і без паніки.</p>
 </article>
 </div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; background: #1C2433; color: #F6F3F1; border-radius: 24px; padding: 24px 32px">
-<p style="margin: 0; font-size: 18px; font-weight: 600">Не знаєте, з чого почати? Напишіть — допоможу обрати формат.</p>
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 999px; background: #F08A62; color: #1C2433; text-decoration: none; font-weight: 700">Записатися на консультацію</a>
+<div class="help__cta">
+<p class="help__cta-text">Не знаєте, з чого почати? Напишіть — допоможу обрати формат.</p>
+<a href="#zapys" class="btn help__cta-btn">Записатися на консультацію</a>
 </div>
 </section>
 
-<section id="formaty" style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 96px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C3261F">Формати роботи</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Один на один, у групі чи для всієї зали</h2>
+<section id="formaty" class="formats">
+<div class="formats__head">
+<p class="eyebrow">Формати роботи</p>
+<h2 class="section-title">Один на один, у групі чи для всієї зали</h2>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
-<img src="img/armchair.jpg" alt="Уляна Бонцьо в кріслі" style="width: 100%; height: 340px; object-fit: cover; object-position: 50% 40%">
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 24px">Консультації</h3>
-<p style="margin: 0; color: #4A5163">Індивідуально та в парі. Онлайн з будь-якої країни або в кабінеті в Харкові.</p>
-<a href="#zapys" style="margin-top: auto; padding-top: 8px; font-weight: 700">Записатися →</a>
-</div>
-</article>
-<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
-<img src="img/group-ig.jpg" alt="Уляна Бонцьо веде групу" style="width: 100%; height: 340px; object-fit: cover; object-position: 50% 40%">
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 24px">Тренінги та групи</h3>
-<p style="margin: 0; color: #4A5163">Кілька днів роботи в безпечному колі: практики, підтримка, люди зі схожим досвідом.</p>
-<a href="#podii" style="margin-top: auto; padding-top: 8px; font-weight: 700">Найближчі події →</a>
-</div>
-</article>
-<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
-<img src="img/lecture-hall.jpg" alt="Уляна Бонцьо веде лекцію" style="width: 100%; height: 340px; object-fit: cover; object-position: 28% 30%">
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 24px">Лекції та воркшопи</h3>
-<p style="margin: 0; color: #4A5163">Для громадських організацій, освітніх центрів, компаній і професійних спільнот.</p>
-<a href="#zaproshennya" style="margin-top: auto; padding-top: 8px; font-weight: 700">Запросити →</a>
-</div>
-</article>
-</div>
-</section>
-
-<section id="pro-mene" style="background: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<img src="img/portrait-red.jpg" alt="Уляна Бонцьо, портрет" style="flex: 0 1 400px; min-width: 0; width: 400px; max-width: 100%; height: 500px; object-fit: cover; object-position: 50% 20%; border-radius: 24px">
-<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C3261F">Про мене</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Уляна Бонцьо</h2>
-<p style="margin: 0; font-size: 19px">Психологиня та сексологиня з Харкова. Працюю в інтегративному підході — підбираю методи під ваш запит, а не підганяю вас під метод.</p>
-<p style="margin: 0; color: #4A5163">Поза кабінетом веду лекції, тренінги й майстерні з громадськими організаціями, навчаю колег-психологів і відкрито говорю про секс-освіту. [Освіта та роки практики.]</p>
-<div style="display: flex; gap: 16px; align-items: flex-start; background: #EFE3D3; border-radius: 20px; padding: 22px 24px">
-<span aria-hidden="true" style="font-family: 'Geologica', sans-serif; font-weight: 800; font-size: 48px; line-height: 0.8; color: #C3261F">“</span>
-<p style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.3">Секс-освіта — треба не боятись, треба дізнаватись!</p>
-</div>
-<dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 16px 32px">
-<div style="flex: 1 1 200px"><dt style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6374">Підхід</dt><dd style="margin: 2px 0 0; font-weight: 600">Інтегративний</dd></div>
-<div style="flex: 1 1 200px"><dt style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6374">Освіта</dt><dd style="margin: 2px 0 0; font-weight: 600">[ВНЗ, спеціальність]</dd></div>
-<div style="flex: 1 1 200px"><dt style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6374">Сексологія</dt><dd style="margin: 2px 0 0; font-weight: 600">[Програма підготовки]</dd></div>
-<div style="flex: 1 1 200px"><dt style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6374">Членство</dt><dd style="margin: 2px 0 0; font-weight: 600">[Професійна асоціація]</dd></div>
+<div class="card-grid">
+<article class="format-card">
+<img src="img/armchair.jpg" alt="Уляна Бонцьо в кріслі" class="format-card__img">
+<div class="format-card__body">
+<h3 class="format-card__title">Консультації</h3>
+<p class="format-card__text">Індивідуально та в парі. Онлайн з будь-якої країни або в кабінеті в Харкові.</p>
+<dl class="price-list">
+<div class="price-list__row"><dt class="price-list__name">Індивідуальна · 50 хв</dt><dd class="price-list__value">1500 грн</dd></div>
+<div class="price-list__row"><dt class="price-list__name">Парна · 80 хв</dt><dd class="price-list__value">2000 грн</dd></div>
 </dl>
-<a href="#zapys" style="font-weight: 700">Instagram @liana_ptashka →</a>
+<a href="#zapys" class="format-card__link">Записатися →</a>
+</div>
+</article>
+<article class="format-card">
+<img src="img/group-ig.jpg" alt="Уляна Бонцьо веде групу" class="format-card__img">
+<div class="format-card__body">
+<h3 class="format-card__title">Тренінги та групи</h3>
+<p class="format-card__text">Кілька днів роботи в безпечному колі: практики, підтримка, люди зі схожим досвідом.</p>
+<dl class="price-list">
+<div class="price-list__row"><dt class="price-list__name">Участь у групі</dt><dd class="price-list__value">[X] грн</dd></div>
+<div class="price-list__row"><dt class="price-list__name">Тренінг для організації</dt><dd class="price-list__value price-list__value--text">індивідуально</dd></div>
+</dl>
+<a href="#podii" class="format-card__link">Найближчі події →</a>
+</div>
+</article>
+<article class="format-card">
+<img src="img/lecture-hall.jpg" alt="Уляна Бонцьо веде лекцію" class="format-card__img format-card__img--lecture">
+<div class="format-card__body">
+<h3 class="format-card__title">Лекції та воркшопи</h3>
+<p class="format-card__text">Для громадських організацій, освітніх центрів, компаній і професійних спільнот.</p>
+<dl class="price-list">
+<div class="price-list__row"><dt class="price-list__name">Лекція, воркшоп</dt><dd class="price-list__value price-list__value--text">індивідуально</dd></div>
+<div class="price-list__row"><dt class="price-list__name">Учасників</dt><dd class="price-list__value price-list__value--text">до 30</dd></div>
+</dl>
+<a href="#zaproshennya" class="format-card__link">Запросити →</a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="pro-mene" class="about">
+<div class="about__inner">
+<img src="img/portrait-red.jpg" alt="Уляна Бонцьо, портрет" class="about__photo">
+<div class="about__content">
+<p class="eyebrow">Про мене</p>
+<h2 class="section-title">Уляна Бонцьо</h2>
+<p class="about__lead">Психологиня та сексологиня з Харкова. Працюю в інтегративному підході — підбираю методи під ваш запит, а не підганяю вас під метод.</p>
+<p class="about__text">Поза кабінетом веду лекції, тренінги й майстерні з громадськими організаціями, навчаю колег-психологів і відкрито говорю про секс-освіту. [Роки практики.]</p>
+<div class="quote">
+<span class="quote__mark" aria-hidden="true">“</span>
+<p class="quote__text">Секс-освіта — треба не боятись, треба дізнаватись!</p>
+</div>
+<dl class="facts">
+<div class="facts__item"><dt class="facts__term">Підхід</dt><dd class="facts__desc">Інтегративний</dd></div>
+<div class="facts__item"><dt class="facts__term">Освіта</dt><dd class="facts__desc">Львівський національний університет імені Івана Франка — соціальний педагог, практичний психолог</dd></div>
+<div class="facts__item"><dt class="facts__term">Сексологія</dt><dd class="facts__desc">Український інститут психотерапії залежностей — сексолог</dd></div>
+<div class="facts__item"><dt class="facts__term">Членство</dt><dd class="facts__desc">[Професійна асоціація]</dd></div>
+</dl>
+<div class="qualifications">
+<p class="eyebrow eyebrow--grey">Кваліфікації</p>
+<ul class="qualifications__list">
+<li class="qualifications__item"><span class="qualifications__name">Військова психологія для психолога</span><span class="qualifications__org">ГО «Українська асоціація фахівців по подоланню наслідків психотравмуючих подій», психологічна кризова служба</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Військова психологія: інтегративний підхід</span><span class="qualifications__org">Міжнародний інститут психології / ГО «Українська асоціація арт-терапевтів»</span></li>
+<li class="qualifications__item"><span class="qualifications__name">8-крокова програма по роботі з втратою</span><span class="qualifications__org">Інститут психології здоровʼя</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Основи когнітивно-поведінкової терапії</span><span class="qualifications__org">Міжнародний інститут психології</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Психологічна допомога постраждалим під час війни</span><span class="qualifications__org">Курси підвищення кваліфікації психологів «Перспектива»</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Робота з психотравмою</span><span class="qualifications__org">Міжнародний інститут психології</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Робота з ПТСР: інтегративний підхід</span><span class="qualifications__org">Міжнародний інститут психології</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Авторський тренінг «Вона за Неї»</span><span class="qualifications__org">Психологічна служба БО «Марш жінок»</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Психологічна допомога при депресивних та тривожних станах</span><span class="qualifications__org">Міжнародний інститут психології</span></li>
+<li class="qualifications__item"><span class="qualifications__name">Інтенсив «Майндфулнес у житті та роботі психолога»</span><span class="qualifications__org">Курси підвищення кваліфікації психологів «Перспектива»</span></li>
+</ul>
+</div>
+<a href="https://www.instagram.com/liana_ptashka/" class="more-link" target="_blank" rel="noopener">Instagram @liana_ptashka →</a>
 </div>
 </div>
 </section>
 
-<section id="ekspertnist" style="background: #1C2433; color: #F6F3F1">
-<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #F08A62">Експертність</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em; color: #FFFFFF">Голос у професійній спільноті</h2>
+<section id="ekspertnist" class="expertise">
+<div class="expertise__inner">
+<div class="section-head expertise__head">
+<div class="section-head__titles">
+<p class="eyebrow eyebrow--light">Експертність</p>
+<h2 class="section-title section-title--light">Голос у професійній спільноті</h2>
 </div>
-<p style="flex: 1 1 380px; min-width: 0; margin: 0; font-size: 18px; color: #C9D0DC">Лекції, тренінги й майстерні з громадськими організаціями, навчання колег і відкриті розмови про складне.</p>
+<p class="expertise__lead">Лекції, тренінги й майстерні з громадськими організаціями, навчання колег і відкриті розмови про складне.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<article style="flex: 1 1 260px; min-width: 0; border: 1px solid #354157; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">Тренінги та лекції</h3>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px">
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">2025 · Центр готовності, Харків</span><span style="font-weight: 600">Тренінг «Особливості стосунків з військовими»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Лекція для близьких</span><span style="font-weight: 600">«Чекати, підтримати та зрозуміти зміни військових»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Сфера · Прайдхаб</span><span style="font-weight: 600">Воркшоп «ІПСО, фейки та жорсткі новини»</span></li>
+<div class="card-grid">
+<article class="expertise-card">
+<h3 class="expertise-card__title">Тренінги та лекції</h3>
+<ul class="expertise-card__list">
+<li class="expertise-card__item"><span class="expertise-card__meta">2025 · Центр готовності, Харків</span><span class="expertise-card__name">Тренінг «Особливості стосунків з військовими»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Лекція для близьких</span><span class="expertise-card__name">«Чекати, підтримати та зрозуміти зміни військових»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Сфера · Прайдхаб</span><span class="expertise-card__name">Воркшоп «ІПСО, фейки та жорсткі новини»</span></li>
 </ul>
 </article>
-<article style="flex: 1 1 260px; min-width: 0; border: 1px solid #354157; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">Для фахівців</h3>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px">
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">УНАС · вебінар</span><span style="font-weight: 600">«Різниця сексуальних потягів та їх особливості при взаємодії між людьми»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Для психологів і сексологів</span><span style="font-weight: 600">Робота з клієнтами різних сексуальностей</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">[РІК] · [ОРГАНІЗАЦІЯ]</span><span style="font-weight: 600">[Супервізія, курс або викладання]</span></li>
+<article class="expertise-card">
+<h3 class="expertise-card__title">Для фахівців</h3>
+<ul class="expertise-card__list">
+<li class="expertise-card__item"><span class="expertise-card__meta">УНАС · вебінар</span><span class="expertise-card__name">«Різниця сексуальних потягів та їх особливості при взаємодії між людьми»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Для психологів і сексологів</span><span class="expertise-card__name">Робота з клієнтами різних сексуальностей</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">[РІК] · [ОРГАНІЗАЦІЯ]</span><span class="expertise-card__name">[Супервізія, курс або викладання]</span></li>
 </ul>
 </article>
-<article style="flex: 1 1 260px; min-width: 0; border: 1px solid #354157; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">Соціальні проєкти</h3>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px">
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Сфера · Стежка · UN Women</span><span style="font-weight: 600">Розмова «Тіло, сексуальність та тиск»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Сфера · Eesti LGBT</span><span style="font-weight: 600">«День відновлення»: майстерні</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Прайдхаб</span><span style="font-weight: 600">«Це було зі мною» — відкрита розмова про свідчення війни</span></li>
+<article class="expertise-card">
+<h3 class="expertise-card__title">Соціальні проєкти</h3>
+<ul class="expertise-card__list">
+<li class="expertise-card__item"><span class="expertise-card__meta">Сфера · Стежка · UN Women</span><span class="expertise-card__name">Розмова «Тіло, сексуальність та тиск»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Сфера · Eesti LGBT</span><span class="expertise-card__name">«День відновлення»: майстерні</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Прайдхаб</span><span class="expertise-card__name">«Це було зі мною» — відкрита розмова про свідчення війни</span></li>
 </ul>
 </article>
-<article style="flex: 1 1 260px; min-width: 0; border: 1px solid #354157; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">Освіта й медіа</h3>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px">
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Зерно · Школа батьківства</span><span style="font-weight: 600">Лекція «Сексуальне виховання»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Подкаст</span><span style="font-weight: 600">«Розмова з психологинею Уляною Бонцьо»</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #F08A62">Авторський курс</span><span style="font-weight: 600">«Курс саморозвитку» [деталі]</span></li>
+<article class="expertise-card">
+<h3 class="expertise-card__title">Освіта й медіа</h3>
+<ul class="expertise-card__list">
+<li class="expertise-card__item"><span class="expertise-card__meta">Зерно · Школа батьківства</span><span class="expertise-card__name">Лекція «Сексуальне виховання»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Подкаст</span><span class="expertise-card__name">«Розмова з психологинею Уляною Бонцьо»</span></li>
+<li class="expertise-card__item"><span class="expertise-card__meta">Авторський курс</span><span class="expertise-card__name">Курс особистісного розвитку «Бути собою» — 5 тренінгів</span></li>
 </ul>
 </article>
 </div>
-<div style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C9D0DC">Події та проєкти разом з</p>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 17px">
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Сфера</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Прайдхаб</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Центр готовності</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">УНАС</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Зерно</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Стежка</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">UN Women</li>
-<li style="flex: 1 1 130px; min-height: 64px; border-radius: 16px; border: 1px solid #354157; display: flex; align-items: center; justify-content: center; padding: 0 12px; text-align: center">Eesti LGBT</li>
+<div class="partners">
+<p class="eyebrow eyebrow--muted">Події та проєкти разом з</p>
+<ul class="partners__list">
+<li class="partners__item">Сфера</li>
+<li class="partners__item">Прайдхаб</li>
+<li class="partners__item">Центр готовності</li>
+<li class="partners__item">УНАС</li>
+<li class="partners__item">Зерно</li>
+<li class="partners__item">Стежка</li>
+<li class="partners__item">UN Women</li>
+<li class="partners__item">Eesti LGBT</li>
 </ul>
 </div>
 </div>
 </section>
 
-<section id="zaproshennya" style="background: #EFE3D3">
-<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-<img src="img/portrait-glasses.jpg" alt="Уляна Бонцьо, портрет" style="flex: 0 1 380px; min-width: 0; width: 380px; max-width: 100%; height: 500px; object-fit: cover; object-position: 50% 20%; border-radius: 28px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C3261F">Для організацій і медіа</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Запросити експертку</h2>
-<p style="margin: 0; font-size: 18px; color: #333B4D">Лекції, тренінги, воркшопи, панельні дискусії та коментарі для медіа. Адаптую тему під вашу аудиторію — від громадських ініціатив до професійних спільнот.</p>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6374">Готові теми</p>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border-top: 1.5px solid #D9C4A8">
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Тренінг</span><span style="flex: 1 1 260px; font-weight: 700">«Стосунки з військовими: правила та обмеження»</span></li>
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Лекція</span><span style="flex: 1 1 260px; font-weight: 700">«Чекати, підтримати та зрозуміти зміни військових»</span></li>
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Воркшоп</span><span style="flex: 1 1 260px; font-weight: 700">«ІПСО, фейки та жорсткі новини: як зберегти менталку»</span></li>
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Розмова</span><span style="flex: 1 1 260px; font-weight: 700">«Тіло, сексуальність та тиск»</span></li>
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Для фахівців</span><span style="flex: 1 1 260px; font-weight: 700">«Різниця сексуальних потягів та їх особливості»</span></li>
-<li style="display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; padding: 12px 0; border-bottom: 1.5px solid #D9C4A8"><span style="flex: 0 0 120px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #5B6374">Для батьків</span><span style="flex: 1 1 260px; font-weight: 700">«Сексуальне виховання»</span></li>
+<section id="zaproshennya" class="invite">
+<div class="invite__inner">
+<img src="img/portrait-glasses.jpg" alt="Уляна Бонцьо, портрет" class="invite__photo">
+<div class="invite__content">
+<p class="eyebrow">Для організацій і медіа</p>
+<h2 class="section-title">Запросити експертку</h2>
+<p class="invite__lead">Лекції, тренінги, воркшопи, панельні дискусії та коментарі для медіа. Адаптую тему під вашу аудиторію — від громадських ініціатив до професійних спільнот.</p>
+<div class="invite__topics">
+<p class="eyebrow eyebrow--grey">Готові теми</p>
+<ul class="topic-list">
+<li class="topic-list__item"><span class="topic-list__type">Тренінг</span><span class="topic-list__name">«Стосунки з військовими: правила та обмеження»</span></li>
+<li class="topic-list__item"><span class="topic-list__type">Лекція</span><span class="topic-list__name">«Чекати, підтримати та зрозуміти зміни військових»</span></li>
+<li class="topic-list__item"><span class="topic-list__type">Воркшоп</span><span class="topic-list__name">«ІПСО, фейки та жорсткі новини: як зберегти менталку»</span></li>
+<li class="topic-list__item"><span class="topic-list__type">Розмова</span><span class="topic-list__name">«Тіло, сексуальність та тиск»</span></li>
+<li class="topic-list__item"><span class="topic-list__type">Для фахівців</span><span class="topic-list__name">«Різниця сексуальних потягів та їх особливості»</span></li>
+<li class="topic-list__item"><span class="topic-list__type">Для батьків</span><span class="topic-list__name">«Сексуальне виховання»</span></li>
 </ul>
 </div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; font-weight: 600">
-<li style="padding: 6px 14px; border-radius: 999px; background: #FFFFFF">Громадські організації</li>
-<li style="padding: 6px 14px; border-radius: 999px; background: #FFFFFF">Освітні центри</li>
-<li style="padding: 6px 14px; border-radius: 999px; background: #FFFFFF">Компанії та HR</li>
-<li style="padding: 6px 14px; border-radius: 999px; background: #FFFFFF">Спільноти психологів</li>
-<li style="padding: 6px 14px; border-radius: 999px; background: #FFFFFF">Медіа</li>
+<p class="invite__note">Вартість тренінгу обговорюється індивідуально і залежить від його тривалості. Кожен тренінг адаптую під аудиторію; він розрахований на кількість до 30 учасників і учасниць, щоб робота була практичною.</p>
+<ul class="tags">
+<li class="tags__item">Громадські організації</li>
+<li class="tags__item">Освітні центри</li>
+<li class="tags__item">Компанії та HR</li>
+<li class="tags__item">Спільноти психологів</li>
+<li class="tags__item">Медіа</li>
 </ul>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; background: #C3261F; color: #FFFFFF; text-decoration: none; font-weight: 700">Запросити експертку</a>
-<a href="#zaproshennya" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; border: 1.5px solid #1C2433; color: #1C2433; text-decoration: none; font-weight: 700; box-sizing: border-box">Презентація спікерки (PDF)</a>
+<div class="actions">
+<a href="#zapys" class="btn btn--lg btn--primary">Запросити експертку</a>
+<a href="#zaproshennya" class="btn btn--lg btn--outline-dark">Презентація спікерки (PDF)</a>
 </div>
 </div>
 </div>
 </section>
 
-<section id="podii" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 48px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Найближчі події</h2>
-<a href="#podii" style="font-weight: 700">Усі події →</a>
+<section id="podii" class="events">
+<div class="section-head events__head">
+<h2 class="section-title">Найближчі події</h2>
+<a href="#podii" class="more-link">Усі події →</a>
 </div>
-<ul style="list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-direction: column; border-top: 1.5px solid #D3D8E0">
-<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 26px 0; border-bottom: 1.5px solid #D3D8E0">
-<span style="flex: 0 0 150px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px">[ДАТА]</span>
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #C3261F">Тренінг · [X] дні</span><span style="font-size: 20px; font-weight: 700">«[НАЗВА ТРЕНІНГУ]»</span></div>
-<span style="flex: 0 1 200px; color: #4A5163">Харків · офлайн</span>
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #1C2433; text-decoration: none; font-weight: 700; font-size: 15px; box-sizing: border-box">Записатися</a>
+<ul class="events__list">
+<li class="event">
+<span class="event__date">[ДАТА]</span>
+<div class="event__info"><span class="event__type">Тренінг · [X] дні</span><span class="event__title">«[НАЗВА ТРЕНІНГУ]»</span></div>
+<span class="event__place">Харків · офлайн</span>
+<span class="event__price">[X] грн</span>
+<a href="#zapys" class="btn btn--sm event__btn">Записатися</a>
 </li>
-<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 26px 0; border-bottom: 1.5px solid #D3D8E0">
-<span style="flex: 0 0 150px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px">[ДАТА]</span>
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #C3261F">Воркшоп</span><span style="font-size: 20px; font-weight: 700">«[НАЗВА ВОРКШОПУ]»</span></div>
-<span style="flex: 0 1 200px; color: #4A5163">Харків · вхід вільний</span>
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #1C2433; text-decoration: none; font-weight: 700; font-size: 15px; box-sizing: border-box">Записатися</a>
+<li class="event">
+<span class="event__date">[ДАТА]</span>
+<div class="event__info"><span class="event__type">Воркшоп</span><span class="event__title">«[НАЗВА ВОРКШОПУ]»</span></div>
+<span class="event__place">Харків · офлайн</span>
+<span class="event__price">Вхід вільний</span>
+<a href="#zapys" class="btn btn--sm event__btn">Записатися</a>
 </li>
-<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 26px 0; border-bottom: 1.5px solid #D3D8E0">
-<span style="flex: 0 0 150px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px">[ДАТА]</span>
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #C3261F">Вебінар для фахівців</span><span style="font-size: 20px; font-weight: 700">«[ТЕМА ВЕБІНАРУ]»</span></div>
-<span style="flex: 0 1 200px; color: #4A5163">Онлайн</span>
-<a href="#zapys" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #1C2433; text-decoration: none; font-weight: 700; font-size: 15px; box-sizing: border-box">Записатися</a>
+<li class="event">
+<span class="event__date">[ДАТА]</span>
+<div class="event__info"><span class="event__type">Вебінар для фахівців</span><span class="event__title">«[ТЕМА ВЕБІНАРУ]»</span></div>
+<span class="event__place">Онлайн</span>
+<span class="event__price">[X] грн</span>
+<a href="#zapys" class="btn btn--sm event__btn">Записатися</a>
 </li>
 </ul>
 </section>
 
-<section id="blog" style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C3261F">Блог і подкаст</p>
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Обережно, відвертість</h2>
-<p style="margin: 0; max-width: 620px; color: #4A5163">Психологічний подкаст на YouTube, записи лекцій і статті — про стосунки, сексуальність і життя під час війни.</p>
+<section id="blog" class="blog">
+<div class="section-head blog__head">
+<div class="section-head__titles">
+<p class="eyebrow">Блог і подкаст</p>
+<h2 class="section-title">Обережно, відвертість</h2>
+<p class="blog__lead">Психологічний подкаст на YouTube, записи лекцій і статті — про стосунки, сексуальність і життя під час війни.</p>
 </div>
-<a href="#blog" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #1C2433; color: #FFFFFF; text-decoration: none; font-weight: 700">
+<a href="#blog" class="btn blog__yt-btn">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z"></path></svg>Дивитися на YouTube</a>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<a href="#blog" style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433">
-<span style="position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 24px; background: #1C2433; overflow: hidden">
-<img src="img/podcast-ig.jpg" alt="Обкладинка подкасту з Уляною Бонцьо" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%">
-<span style="position: absolute; top: 18px; left: 18px; padding: 6px 12px; border-radius: 999px; background: #F08A62; color: #1C2433; font-size: 13px; font-weight: 700">Подкаст</span>
-<span style="position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: #C3261F; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+<div class="blog__media">
+<a href="#blog" class="video-feature">
+<span class="video-feature__cover">
+<img src="img/podcast-ig.jpg" alt="Обкладинка подкасту з Уляною Бонцьо" class="video-feature__img">
+<span class="video-feature__badge">Подкаст</span>
+<span class="video-feature__play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
 </span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6374">[НАЗВА ПОДКАСТУ] · [ТРИВАЛІСТЬ]</span>
-<span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">«Розмова з психологинею Уляною Бонцьо»</span>
+<span class="video-feature__meta">[НАЗВА ПОДКАСТУ] · [ТРИВАЛІСТЬ]</span>
+<span class="video-feature__title">«Розмова з психологинею Уляною Бонцьо»</span>
 </a>
-<div style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<a href="#blog" style="display: flex; gap: 16px; align-items: center; text-decoration: none; color: #1C2433">
-<span style="flex: 0 0 160px; height: 90px; border-radius: 14px; overflow: hidden; position: relative; background: #1C2433"><img src="img/lecture-military-ig.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"></span>
-<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #C3261F">Запис лекції</span><span style="font-weight: 700; line-height: 1.35">«Стосунки з військовими: правила та обмеження»</span></span>
+<div class="video-list">
+<a href="#blog" class="video-item">
+<span class="video-item__thumb video-item__thumb--photo"><img src="img/lecture-military-ig.jpg" alt="" class="video-item__img"></span>
+<span class="video-item__body"><span class="video-item__type">Запис лекції</span><span class="video-item__title">«Стосунки з військовими: правила та обмеження»</span></span>
 </a>
-<a href="#blog" style="display: flex; gap: 16px; align-items: center; text-decoration: none; color: #1C2433">
-<span style="flex: 0 0 160px; height: 90px; border-radius: 14px; background: #E3E8F0; display: flex; align-items: center; justify-content: center"><span style="width: 40px; height: 40px; border-radius: 50%; background: #1C2433; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
-<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #C3261F">Воркшоп</span><span style="font-weight: 700; line-height: 1.35">«ІПСО, фейки та жорсткі новини»</span></span>
+<a href="#blog" class="video-item">
+<span class="video-item__thumb video-item__thumb--blue"><span class="video-item__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="video-item__body"><span class="video-item__type">Воркшоп</span><span class="video-item__title">«ІПСО, фейки та жорсткі новини»</span></span>
 </a>
-<a href="#blog" style="display: flex; gap: 16px; align-items: center; text-decoration: none; color: #1C2433">
-<span style="flex: 0 0 160px; height: 90px; border-radius: 14px; background: #EFE3D3; display: flex; align-items: center; justify-content: center"><span style="width: 40px; height: 40px; border-radius: 50%; background: #1C2433; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
-<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 700; color: #C3261F">Інтерв’ю</span><span style="font-weight: 700; line-height: 1.35">[Канал або медіа]: «[тема розмови]»</span></span>
+<a href="#blog" class="video-item">
+<span class="video-item__thumb video-item__thumb--sand"><span class="video-item__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="video-item__body"><span class="video-item__type">Інтерв’ю</span><span class="video-item__title">[Канал або медіа]: «[тема розмови]»</span></span>
 </a>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: #E3E8F0; font-size: 13px; font-weight: 700">Стосунки</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25">Як підтримати близьку людину, яка повернулася з війни</h3>
-<span style="font-size: 14px; color: #5B6374">[X] хв читання</span>
-<a href="#blog" style="margin-top: auto; font-weight: 700">Читати →</a>
+<div class="card-grid">
+<article class="post-card">
+<span class="post-card__tag">Стосунки</span>
+<h3 class="post-card__title">Як підтримати близьку людину, яка повернулася з війни</h3>
+<span class="post-card__meta">[X] хв читання</span>
+<a href="#blog" class="post-card__link">Читати →</a>
 </article>
-<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: #EFE3D3; font-size: 13px; font-weight: 700">Секс-освіта</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25">Чому про секс треба не боятись говорити, а дізнаватись</h3>
-<span style="font-size: 14px; color: #5B6374">[X] хв читання</span>
-<a href="#blog" style="margin-top: auto; font-weight: 700">Читати →</a>
+<article class="post-card">
+<span class="post-card__tag post-card__tag--sand">Секс-освіта</span>
+<h3 class="post-card__title">Чому про секс треба не боятись говорити, а дізнаватись</h3>
+<span class="post-card__meta">[X] хв читання</span>
+<a href="#blog" class="post-card__link">Читати →</a>
 </article>
-<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: #E3E8F0; font-size: 13px; font-weight: 700">Для батьків</span>
-<h3 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25">Як говорити з дитиною про тіло і межі</h3>
-<span style="font-size: 14px; color: #5B6374">[X] хв читання</span>
-<a href="#blog" style="margin-top: auto; font-weight: 700">Читати →</a>
+<article class="post-card">
+<span class="post-card__tag">Для батьків</span>
+<h3 class="post-card__title">Як говорити з дитиною про тіло і межі</h3>
+<span class="post-card__meta">[X] хв читання</span>
+<a href="#blog" class="post-card__link">Читати →</a>
 </article>
 </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 0 32px 72px">
-<div style="background: #E3E8F0; border-radius: 32px; padding: clamp(32px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 32px 48px">
-<h2 style="flex: 1 1 300px; min-width: 0; margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(26px, 3vw, 38px); line-height: 1.2; letter-spacing: -0.02em">Безпечний простір — основа моєї роботи</h2>
-<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 32px">
-<div style="flex: 1 1 240px"><h3 style="margin: 0 0 6px; font-size: 18px">Конфіденційність</h3><p style="margin: 0; color: #333B4D">Усе, що ви розповідаєте, лишається між нами.</p></div>
-<div style="flex: 1 1 240px"><h3 style="margin: 0 0 6px; font-size: 18px">Без оцінок</h3><p style="margin: 0; color: #333B4D">Тут немає «нормально» чи «ненормально» — є ваш досвід і ваші цілі.</p></div>
-<div style="flex: 1 1 240px"><h3 style="margin: 0 0 6px; font-size: 18px">ЛГБТ-friendly</h3><p style="margin: 0; color: #333B4D">Працюю з людьми будь-якої орієнтації та гендерної ідентичності, з будь-якими парами.</p></div>
-<div style="flex: 1 1 240px"><h3 style="margin: 0 0 6px; font-size: 18px">Інтегративний підхід</h3><p style="margin: 0; color: #333B4D">Поєдную методи під ваш запит, а не підганяю вас під метод.</p></div>
+<section class="safe">
+<div class="safe__panel">
+<h2 class="safe__title">Безпечний простір — основа моєї роботи</h2>
+<div class="safe__list">
+<div class="safe__item"><h3 class="safe__item-title">Конфіденційність</h3><p class="safe__item-text">Усе, що ви розповідаєте, лишається між нами.</p></div>
+<div class="safe__item"><h3 class="safe__item-title">Без оцінок</h3><p class="safe__item-text">Тут немає «нормально» чи «ненормально» — є ваш досвід і ваші цілі.</p></div>
+<div class="safe__item"><h3 class="safe__item-title">ЛГБТ-friendly</h3><p class="safe__item-text">Працюю з людьми будь-якої орієнтації та гендерної ідентичності, з будь-якими парами.</p></div>
+<div class="safe__item"><h3 class="safe__item-title">Інтегративний підхід</h3><p class="safe__item-text">Поєдную методи під ваш запит, а не підганяю вас під метод.</p></div>
 </div>
 </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 88px">
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em">Як записатися</h2>
-<ol style="list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 20px">
-<li style="flex: 1 1 280px; min-width: 0; border-top: 3px solid #1C2433; padding-top: 20px"><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 28px; color: #C3261F">1</span><h3 style="margin: 8px 0 6px; font-size: 19px">Залиште заявку</h3><p style="margin: 0; color: #4A5163">У Telegram, Instagram чи на пошту. Можна коротко, без подробиць.</p></li>
-<li style="flex: 1 1 280px; min-width: 0; border-top: 3px solid #1C2433; padding-top: 20px"><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 28px; color: #C3261F">2</span><h3 style="margin: 8px 0 6px; font-size: 19px">Коротке знайомство</h3><p style="margin: 0; color: #4A5163">Узгоджуємо формат і час, відповідаю на ваші запитання.</p></li>
-<li style="flex: 1 1 280px; min-width: 0; border-top: 3px solid #1C2433; padding-top: 20px"><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 28px; color: #C3261F">3</span><h3 style="margin: 8px 0 6px; font-size: 19px">Перша зустріч</h3><p style="margin: 0; color: #4A5163">Онлайн або в кабінеті в Харкові. Темп і глибину розмови обираєте ви.</p></li>
+<section class="steps">
+<h2 class="section-title">Як записатися</h2>
+<ol class="steps__list">
+<li class="steps__item"><span class="steps__num">1</span><h3 class="steps__title">Залиште заявку</h3><p class="steps__text">У Telegram, Instagram чи на пошту. Можна коротко, без подробиць.</p></li>
+<li class="steps__item"><span class="steps__num">2</span><h3 class="steps__title">Коротке знайомство</h3><p class="steps__text">Узгоджуємо формат і час, відповідаю на ваші запитання.</p></li>
+<li class="steps__item"><span class="steps__num">3</span><h3 class="steps__title">Перша зустріч</h3><p class="steps__text">Онлайн або в кабінеті в Харкові. Темп і глибину розмови обираєте ви.</p></li>
 </ol>
+<p class="steps__note">Консультації — за повною передоплатою: я бронюю цей час для вас. Якщо попередите не пізніше ніж за добу, перенесемо зустріч; якщо пізніше — оплата не повертається.</p>
 </section>
 
-<section id="zapys" style="background: #1C2433; color: #F6F3F1">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 64px">
-<h2 style="margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.02em; color: #FFFFFF">Запис і співпраця</h2>
-<p style="flex: 1 1 380px; min-width: 0; margin: 0; font-size: 18px; color: #D5DBE5">Консультація, участь у групі чи запрошення на лекцію — напишіть у зручний месенджер, і я відповім протягом [24 годин] у робочі дні.</p>
+<section id="zapys" class="contact">
+<div class="contact__inner">
+<div class="section-head">
+<h2 class="section-title section-title--light">Запис і співпраця</h2>
+<p class="contact__lead">Консультація, участь у групі чи запрошення на лекцію — напишіть у зручний месенджер, і я відповім протягом [24 годин] у робочі дні.</p>
 </div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px">
-<li style="flex: 1 1 260px; min-width: 0"><a href="#zapys" style="display: flex; flex-direction: column; gap: 6px; padding: 28px; border-radius: 24px; background: #C3261F; color: #FFFFFF; text-decoration: none"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Telegram</span><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px">[@нік]</span><span style="font-size: 15px; font-weight: 600">Написати →</span></a></li>
-<li style="flex: 1 1 260px; min-width: 0"><a href="#zapys" style="display: flex; flex-direction: column; gap: 6px; padding: 28px; border-radius: 24px; border: 1px solid #354157; color: #F6F3F1; text-decoration: none"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F08A62">Instagram</span><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px">@liana_ptashka</span><span style="font-size: 15px; font-weight: 600">Перейти →</span></a></li>
-<li style="flex: 1 1 260px; min-width: 0"><a href="#zapys" style="display: flex; flex-direction: column; gap: 6px; padding: 28px; border-radius: 24px; border: 1px solid #354157; color: #F6F3F1; text-decoration: none"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F08A62">Email</span><span style="font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px">[пошта]</span><span style="font-size: 15px; font-weight: 600">Написати →</span></a></li>
+<ul class="contact__list">
+<li class="contact__item"><a href="https://t.me/lana_birdie" class="contact-card contact-card--primary" target="_blank" rel="noopener"><span class="contact-card__label">Telegram</span><span class="contact-card__value">@lana_birdie</span><span class="contact-card__action">Написати →</span></a></li>
+<li class="contact__item"><a href="https://www.instagram.com/liana_ptashka/" class="contact-card contact-card--outline" target="_blank" rel="noopener"><span class="contact-card__label contact-card__label--accent">Instagram</span><span class="contact-card__value">@liana_ptashka</span><span class="contact-card__action">Перейти →</span></a></li>
+<li class="contact__item"><a href="https://www.facebook.com/psyholog.uliana" class="contact-card contact-card--outline" target="_blank" rel="noopener"><span class="contact-card__label contact-card__label--accent">Facebook</span><span class="contact-card__value">psyholog.uliana</span><span class="contact-card__action">Перейти →</span></a></li>
+<li class="contact__item"><a href="#zapys" class="contact-card contact-card--outline"><span class="contact-card__label contact-card__label--accent">Email</span><span class="contact-card__value">[пошта]</span><span class="contact-card__action">Написати →</span></a></li>
 </ul>
 </div>
 </section>
 
-<footer style="max-width: 1240px; margin: 0 auto; padding: 36px 32px 48px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: center; font-size: 14px; color: #5B6374">
-<div style="display: flex; align-items: center; gap: 12px">
+<footer class="site-footer">
+<div class="site-footer__brand">
 <svg width="36" height="33" viewBox="0 0 44 40" aria-hidden="true"><path d="M20 4a16 16 0 1 1-9.2 29.1L4 36l2.6-7.1A16 16 0 0 1 20 4z" fill="#C3261F"></path><path d="M35 15l7 3.5-7 3.5z" fill="#F08A62"></path><circle cx="26" cy="13.5" r="2.2" fill="#FFFFFF"></circle><path d="M11 21c4 5 11 6 16 2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path></svg>
-<p style="margin: 0">© 2026 Уляна Бонцьо. Психологиня та сексологиня, Харків.</p>
+<p class="site-footer__text">© 2026 Уляна Бонцьо. Психологиня та сексологиня, Харків.</p>
 </div>
-<p style="margin: 0">Сайт не є службою екстреної допомоги. У кризовій ситуації телефонуйте 112.</p>
+<p class="site-footer__text">Сайт не є службою екстреної допомоги. У кризовій ситуації телефонуйте 112.</p>
 <a href="#top">Політика конфіденційності</a>
 </footer>
 
 </div>
+<script src="js/main.js"></script>
 </body>
 </html>

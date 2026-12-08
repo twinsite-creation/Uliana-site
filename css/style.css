@@ -1,0 +1,766 @@
+/* =========================================================
+   Сайт Уляни Бонцьо — основні стилі
+   Кольори: #1C2433 синій · #F6F3F1 пудровий · #C3261F червоний
+            #F08A62 мідь · #EFE3D3 карамельний · #E3E8F0 сіро-блакитний
+   ========================================================= */
+
+/* ---------- База ---------- */
+body { margin: 0; background: #F6F3F1; }
+a { color: #1C2433; }
+a:hover { color: #C3261F; }
+header a { color: #F6F3F1; }
+header a:hover { color: #F08A62; }
+input, select, textarea, button { font-family: inherit; font-size: 16px; }
+
+.page {
+  background: #F6F3F1;
+  color: #1C2433;
+  font-family: 'Commissioner', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ---------- Спільні елементи ---------- */
+.eyebrow {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #C3261F;
+}
+.eyebrow--light { color: #F08A62; }
+.eyebrow--muted { color: #C9D0DC; }
+.eyebrow--grey { letter-spacing: 0.06em; color: #5B6374; }
+
+.section-title {
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: clamp(30px, 3.6vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.section-title--light { color: #FFFFFF; }
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px 64px;
+}
+.section-head__titles {
+  flex: 1 1 520px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-grid { display: flex; flex-wrap: wrap; gap: 20px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.more-link { font-weight: 700; }
+
+/* Кнопки-пігулки */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.btn--sm { min-height: 44px; padding: 0 22px; font-size: 15px; }
+.btn--lg { min-height: 54px; padding: 0 26px; }
+.btn--primary,
+.btn--primary:hover { background: #C3261F; color: #FFFFFF; }
+.btn--outline-light,
+.btn--outline-light:hover { box-sizing: border-box; border: 1.5px solid #F6F3F1; color: #F6F3F1; }
+.btn--outline-dark,
+.btn--outline-dark:hover { box-sizing: border-box; border: 1.5px solid #1C2433; color: #1C2433; }
+
+/* ---------- Перший екран ---------- */
+.hero {
+  padding-top: var(--header-h);
+  background: #1C2433;
+  color: #F6F3F1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Шапка: закріплена зверху на всіх екранах */
+:root { --header-h: 70px; }
+html { scroll-padding-top: var(--header-h); }
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: #1C2433;
+  box-shadow: 0 1px 0 rgba(246, 243, 241, 0.12);
+}
+.site-header__inner {
+  width: 100%;
+  max-width: 1376px;
+  min-height: var(--header-h);
+  margin: 0 auto;
+  padding: 0 32px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+/* На ПК меню й кнопка стоять у рядку шапки */
+.site-header__menu { display: contents; }
+
+.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo__text { display: flex; flex-direction: column; line-height: 1.15; }
+.logo__name { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; }
+.logo__tagline { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; }
+
+.nav { display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: 15px; font-weight: 600; }
+.nav__link { text-decoration: none; }
+
+/* Кнопка-бургер: тільки на вузьких екранах */
+.menu-toggle {
+  display: none;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1.5px solid rgba(246, 243, 241, 0.4);
+  border-radius: 999px;
+  background: transparent;
+  color: #F6F3F1;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.menu-toggle__bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.site-header--open .menu-toggle__bar:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.site-header--open .menu-toggle__bar:nth-child(2) { opacity: 0; }
+.site-header--open .menu-toggle__bar:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 1180px) {
+  :root { --header-h: 64px; }
+  .site-header__inner { padding: 0 24px; gap: 12px; }
+  .menu-toggle { display: flex; }
+  .site-header__menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - var(--header-h));
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 8px 24px 28px;
+    box-sizing: border-box;
+    background: #1C2433;
+    border-bottom: 1px solid rgba(246, 243, 241, 0.12);
+  }
+  .site-header--open .site-header__menu { display: flex; }
+  .nav { flex-direction: column; flex-wrap: nowrap; gap: 0; width: 100%; font-size: 18px; }
+  .nav__link {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    border-bottom: 1px solid rgba(246, 243, 241, 0.12);
+  }
+}
+@media (prefers-reduced-motion: reduce) { .menu-toggle__bar { transition: none; } }
+
+.hero__inner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+  min-height: 780px;
+}
+.hero__media {
+  flex: 1 1 520px;
+  min-width: 0;
+  min-height: 640px;
+  position: relative;
+  overflow: hidden;
+}
+.hero__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+.hero__content {
+  flex: 1 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+  padding: 56px clamp(24px, 5vw, 88px) 128px;
+  box-sizing: border-box;
+}
+.hero__badge {
+  margin: 0;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 243, 241, 0.4);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.hero__badge-dot { width: 8px; height: 8px; border-radius: 50%; background: #F08A62; }
+.hero__title {
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: clamp(42px, 5.6vw, 84px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+}
+.hero__subtitle {
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 600;
+  font-size: clamp(19px, 1.9vw, 26px);
+  line-height: 1.3;
+  color: #F08A62;
+}
+.hero__text { margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #D5DBE5; }
+.hero__btn { font-size: 16px; }
+
+/* Біжуча стрічка */
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  padding: 16px 0;
+  background: rgba(28, 36, 51, 0.55);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(246, 243, 241, 0.2);
+  color: #FFFFFF;
+}
+.marquee__track { display: flex; width: max-content; animation: marquee 55s linear infinite; }
+.marquee__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.marquee__item { display: flex; align-items: center; gap: 24px; padding-right: 24px; }
+.marquee__dot { width: 6px; height: 6px; border-radius: 50%; background: #F08A62; }
+@media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } }
+
+/* ---------- Чим я можу допомогти ---------- */
+.help {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 96px 32px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.help__lead { flex: 1 1 360px; min-width: 0; margin: 0; color: #4A5163; }
+
+.service-card {
+  flex: 1 1 340px;
+  min-width: 0;
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.service-card__num { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 15px; color: #C3261F; }
+.service-card__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25; }
+.service-card__text { margin: 0; color: #4A5163; }
+
+.help__cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  background: #1C2433;
+  color: #F6F3F1;
+  border-radius: 24px;
+  padding: 24px 32px;
+}
+.help__cta-text { margin: 0; font-size: 18px; font-weight: 600; }
+.help__cta-btn,
+.help__cta-btn:hover { min-height: 50px; padding: 0 24px; background: #F08A62; color: #1C2433; }
+
+/* ---------- Формати роботи ---------- */
+.formats {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 32px 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.formats__head { display: flex; flex-direction: column; gap: 14px; }
+
+.format-card {
+  flex: 1 1 320px;
+  min-width: 0;
+  background: #FFFFFF;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.format-card__img { width: 100%; height: 340px; object-fit: cover; object-position: 50% 40%; }
+.format-card__img--lecture { object-position: 28% 30%; }
+.format-card__body { padding: 28px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto; }
+.format-card__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 24px; }
+.format-card__text { margin: 0; color: #4A5163; }
+.format-card__link { margin-top: auto; padding-top: 8px; font-weight: 700; }
+
+/* ---------- Про мене ---------- */
+.about { background: #FFFFFF; }
+.about__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 96px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px;
+  align-items: flex-start;
+}
+.about__photo {
+  flex: 0 1 400px;
+  min-width: 0;
+  width: 400px;
+  max-width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 24px;
+}
+.about__content { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.about__lead { margin: 0; font-size: 19px; }
+.about__text { margin: 0; color: #4A5163; }
+
+.quote {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: #EFE3D3;
+  border-radius: 20px;
+  padding: 22px 24px;
+}
+.quote__mark { font-family: 'Geologica', sans-serif; font-weight: 800; font-size: 48px; line-height: 0.8; color: #C3261F; }
+.quote__text { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.3; }
+
+.facts { margin: 0; display: flex; flex-wrap: wrap; gap: 16px 32px; }
+.facts__item { flex: 1 1 200px; }
+.facts__term { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5B6374; }
+.facts__desc { margin: 2px 0 0; font-weight: 600; }
+
+/* ---------- Експертність ---------- */
+.expertise { background: #1C2433; color: #F6F3F1; }
+.expertise__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 96px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.expertise__head { gap: 24px 64px; }
+.expertise__lead { flex: 1 1 380px; min-width: 0; margin: 0; font-size: 18px; color: #C9D0DC; }
+
+.expertise-card {
+  flex: 1 1 260px;
+  min-width: 0;
+  border: 1px solid #354157;
+  border-radius: 24px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.expertise-card__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; }
+.expertise-card__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+.expertise-card__item { display: flex; flex-direction: column; gap: 2px; }
+.expertise-card__meta { font-size: 13px; font-weight: 700; color: #F08A62; }
+.expertise-card__name { font-weight: 600; }
+
+.partners { display: flex; flex-direction: column; gap: 16px; }
+.partners__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+}
+.partners__item {
+  flex: 1 1 130px;
+  min-height: 64px;
+  border-radius: 16px;
+  border: 1px solid #354157;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  text-align: center;
+}
+
+/* ---------- Запросити експертку ---------- */
+.invite { background: #EFE3D3; }
+.invite__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 96px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px;
+  align-items: flex-start;
+}
+.invite__photo {
+  flex: 0 1 380px;
+  min-width: 0;
+  width: 380px;
+  max-width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 28px;
+}
+.invite__content { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.invite__lead { margin: 0; font-size: 18px; color: #333B4D; }
+.invite__note { margin: 0; font-size: 15px; color: #4A5163; }
+.invite__topics { display: flex; flex-direction: column; gap: 10px; }
+
+.topic-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1.5px solid #D9C4A8;
+}
+.topic-list__item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1.5px solid #D9C4A8;
+}
+.topic-list__type {
+  flex: 0 0 120px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5B6374;
+}
+.topic-list__name { flex: 1 1 260px; font-weight: 700; }
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.tags__item { padding: 6px 14px; border-radius: 999px; background: #FFFFFF; }
+
+/* ---------- Найближчі події ---------- */
+.events { max-width: 1240px; margin: 0 auto; padding: 96px 32px 48px; }
+.events__head { gap: 16px; }
+.events__list {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1.5px solid #D3D8E0;
+}
+
+.event {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  padding: 26px 0;
+  border-bottom: 1.5px solid #D3D8E0;
+}
+.event__date { flex: 0 0 150px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; }
+.event__info { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.event__type { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #C3261F; }
+.event__title { font-size: 20px; font-weight: 700; }
+.event__place { flex: 0 1 180px; color: #4A5163; }
+.event__price { flex: 0 0 120px; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 18px; white-space: nowrap; }
+.event__btn { box-sizing: border-box; border: 1.5px solid #1C2433; }
+
+/* ---------- Блог і подкаст ---------- */
+.blog {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 48px 32px 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.blog__head { gap: 20px 48px; }
+.blog__lead { margin: 0; max-width: 620px; color: #4A5163; }
+.blog__yt-btn,
+.blog__yt-btn:hover { gap: 10px; min-height: 52px; padding: 0 24px; background: #1C2433; color: #FFFFFF; }
+.blog__media { display: flex; flex-wrap: wrap; gap: 24px; }
+
+.video-feature,
+.video-feature:hover {
+  flex: 3 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-decoration: none;
+  color: #1C2433;
+}
+.video-feature__cover {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  background: #1C2433;
+  overflow: hidden;
+}
+.video-feature__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.video-feature__badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #F08A62;
+  color: #1C2433;
+  font-size: 13px;
+  font-weight: 700;
+}
+.video-feature__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 84px;
+  height: 84px;
+  margin: -42px 0 0 -42px;
+  border-radius: 50%;
+  background: #C3261F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-feature__meta { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6374; }
+.video-feature__title { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2; }
+
+.video-list { flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.video-item,
+.video-item:hover { display: flex; gap: 16px; align-items: center; text-decoration: none; color: #1C2433; }
+.video-item__thumb { flex: 0 0 160px; height: 90px; border-radius: 14px; }
+.video-item__thumb--photo { overflow: hidden; position: relative; background: #1C2433; }
+.video-item__thumb--blue,
+.video-item__thumb--sand { display: flex; align-items: center; justify-content: center; }
+.video-item__thumb--blue { background: #E3E8F0; }
+.video-item__thumb--sand { background: #EFE3D3; }
+.video-item__img { width: 100%; height: 100%; object-fit: cover; }
+.video-item__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1C2433;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-item__body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.video-item__type { font-size: 13px; font-weight: 700; color: #C3261F; }
+.video-item__title { font-weight: 700; line-height: 1.35; }
+
+.post-card {
+  flex: 1 1 300px;
+  min-width: 0;
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.post-card__tag {
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #E3E8F0;
+  font-size: 13px;
+  font-weight: 700;
+}
+.post-card__tag--sand { background: #EFE3D3; }
+.post-card__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25; }
+.post-card__meta { font-size: 14px; color: #5B6374; }
+.post-card__link { margin-top: auto; font-weight: 700; }
+
+/* ---------- Безпечний простір ---------- */
+.safe { max-width: 1240px; margin: 0 auto; padding: 0 32px 72px; }
+.safe__panel {
+  background: #E3E8F0;
+  border-radius: 32px;
+  padding: clamp(32px, 4vw, 56px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 48px;
+}
+.safe__title {
+  flex: 1 1 300px;
+  min-width: 0;
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.safe__list { flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 32px; }
+.safe__item { flex: 1 1 240px; }
+.safe__item-title { margin: 0 0 6px; font-size: 18px; }
+.safe__item-text { margin: 0; color: #333B4D; }
+
+/* ---------- Як записатися ---------- */
+.steps { max-width: 1240px; margin: 0 auto; padding: 24px 32px 88px; }
+.steps__list { list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 20px; }
+.steps__item { flex: 1 1 280px; min-width: 0; border-top: 3px solid #1C2433; padding-top: 20px; }
+.steps__num { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 28px; color: #C3261F; }
+.steps__title { margin: 8px 0 6px; font-size: 19px; }
+.steps__text { margin: 0; color: #4A5163; }
+
+/* ---------- Запис і співпраця ---------- */
+.contact { background: #1C2433; color: #F6F3F1; }
+.contact__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 88px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.contact__lead { flex: 1 1 380px; min-width: 0; margin: 0; font-size: 18px; color: #D5DBE5; }
+.contact__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px; }
+.contact__item { flex: 1 1 260px; min-width: 0; }
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 28px;
+  border-radius: 24px;
+  text-decoration: none;
+}
+.contact-card--primary,
+.contact-card--primary:hover { background: #C3261F; color: #FFFFFF; }
+.contact-card--outline,
+.contact-card--outline:hover { border: 1px solid #354157; color: #F6F3F1; }
+.contact-card__label { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.contact-card__label--accent { color: #F08A62; }
+.contact-card__value { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; }
+.contact-card__action { font-size: 15px; font-weight: 600; }
+
+/* ---------- Футер ---------- */
+.site-footer {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 32px 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #5B6374;
+}
+.site-footer__brand { display: flex; align-items: center; gap: 12px; }
+.site-footer__text { margin: 0; }
+
+/* ---------- Ціни ---------- */
+.price-list { margin: 4px 0 0; border-top: 1px solid #D3D8E0; }
+.price-list__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #D3D8E0;
+}
+.price-list__name { color: #4A5163; }
+.price-list__value { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 20px; white-space: nowrap; }
+.price-list__value--text { font-family: inherit; font-size: 17px; }
+
+/* ---------- Кваліфікації ---------- */
+.qualifications { display: flex; flex-direction: column; gap: 10px; }
+.qualifications__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #D3D8E0;
+}
+.qualifications__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+  border-bottom: 1px solid #D3D8E0;
+}
+.qualifications__name { font-weight: 600; line-height: 1.4; }
+.qualifications__org { font-size: 14px; line-height: 1.4; color: #5B6374; }
+
+/* ---------- Правила запису ---------- */
+.steps__note { margin: 28px 0 0; max-width: 760px; font-size: 15px; color: #4A5163; }
