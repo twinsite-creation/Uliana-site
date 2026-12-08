@@ -24,3 +24,16 @@
     if (e.key === 'Escape') setOpen(false);
   });
 })();
+
+// Часті запитання: плавне відкриття / закриття
+(function () {
+  var toggles = document.querySelectorAll('.faq__toggle');
+  toggles.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq__item');
+      var open = !item.classList.contains('faq__item--open');
+      item.classList.toggle('faq__item--open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
