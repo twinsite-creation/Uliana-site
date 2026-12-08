@@ -922,3 +922,162 @@ html { scroll-padding-top: var(--header-h); }
 
 /* ---------- Правила запису ---------- */
 .steps__note { margin: 28px 0 0; max-width: 760px; font-size: 15px; color: #4A5163; }
+
+/* =========================================================
+   Багатосторінковий сайт: спільні блоки внутрішніх сторінок
+   ========================================================= */
+
+/* Активний пункт меню */
+.nav__link[aria-current="page"] { color: #F08A62; }
+.more-link--light { color: #F08A62; }
+.more-link--light:hover { color: #FFFFFF; }
+
+/* Універсальна секція */
+.block {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 72px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.block--tight { padding-top: 0; }
+.block__lead { flex: 1 1 360px; min-width: 0; margin: 0; color: #4A5163; }
+
+/* ---------- Перший екран внутрішньої сторінки ---------- */
+.page-hero { padding-top: var(--header-h); background: #1C2433; color: #F6F3F1; }
+.page-hero__inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 72px 32px 88px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 40px 64px;
+}
+.page-hero__content { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.page-hero__title {
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+.page-hero__lead { margin: 0; max-width: 600px; font-size: 19px; line-height: 1.6; color: #D5DBE5; }
+.page-hero__media { flex: 0 1 460px; min-width: 0; }
+.page-hero__img {
+  display: block;
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 24px;
+}
+.page-hero__img--armchair { object-position: 40% 45%; }
+.page-hero__img--portrait { object-position: 50% 25%; }
+.page-hero__img--hall { object-position: 28% 30%; }
+.page-hero__img--lecture { object-position: 50% 35%; }
+.page-hero--text .page-hero__inner { padding-top: 96px; padding-bottom: 104px; }
+.page-hero--text .page-hero__title { font-size: clamp(42px, 6.5vw, 84px); }
+
+/* Навігація по сторінці */
+.jump { margin-top: 10px; }
+.jump__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.jump__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  box-sizing: border-box;
+  border: 1px solid #354157;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #F6F3F1;
+}
+.jump__link:hover { border-color: #F08A62; color: #F08A62; }
+
+@media (max-width: 1023px) {
+  .page-hero__inner { flex-direction: column-reverse; align-items: stretch; padding: 24px 24px 64px; }
+  .page-hero__media { flex: none; }
+  .page-hero__content { flex: none; }
+  .page-hero__img { height: 448px; }
+  .page-hero--text .page-hero__inner { padding-top: 56px; padding-bottom: 72px; }
+}
+@media (max-width: 599px) {
+  .page-hero__inner { padding: 16px 16px 56px; }
+  .page-hero__content { padding: 0 8px; }
+  .page-hero__img { height: 384px; }
+  .page-hero__lead { font-size: 17px; }
+}
+
+/* ---------- Вартість консультацій ---------- */
+.prices { padding-top: 24px; }
+.prices__lead { flex: 1 1 360px; min-width: 0; margin: 0; color: #4A5163; }
+.price-card {
+  flex: 1 1 300px;
+  min-width: 0;
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.price-card--dark { background: #1C2433; color: #F6F3F1; }
+.price-card--soft { background: #E3E8F0; }
+.price-card__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.25; }
+.price-card__value {
+  margin: 8px 0 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 700;
+  font-size: clamp(40px, 4.4vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #C3261F;
+}
+.price-card--dark .price-card__value { color: #F08A62; }
+.price-card__meta { margin: 0; font-weight: 700; }
+.price-card__text { margin: 0; color: #4A5163; }
+.price-card--dark .price-card__text { color: #C9D0DC; }
+.price-card__list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #333B4D; }
+
+/* ---------- Як проходять групи ---------- */
+.groups { padding-top: 24px; }
+.groups__panel {
+  background: #FFFFFF;
+  border-radius: 32px;
+  padding: clamp(28px, 4vw, 56px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px 64px;
+}
+.groups__text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.groups__lead { margin: 0; color: #4A5163; }
+.groups__prices { flex: 1 1 320px; min-width: 0; }
+.service-card--compact { flex-basis: 150px; padding: 28px; }
+
+/* ---------- Події: шапка й архів ---------- */
+.events__lead { flex: 1 1 360px; min-width: 0; margin: 0; color: #4A5163; }
+.events--archive { padding-top: 48px; padding-bottom: 72px; }
+.event__desc { font-size: 15px; color: #4A5163; }
+.event__link { flex: 0 0 120px; font-weight: 700; }
+
+/* ---------- Освіта ---------- */
+.education { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 40px 64px; }
+.education__head { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.education__head .facts { flex-direction: column; gap: 16px; }
+.education__head .facts__item { flex: none; }
+.education__list { flex: 2 1 560px; min-width: 0; }
+
+/* ---------- Головна: нові публікації, блог-сторінка ---------- */
+.latest { padding-top: 96px; padding-bottom: 96px; }
+.blog--page { padding-top: 88px; }
+.safe--spaced { padding-top: 72px; }
+.invite__photo--hall { object-position: 28% 30%; }
+.page-hero__img--tablet { object-position: 50% 25%; }
+.blog__yt-btn--hero { gap: 10px; }
