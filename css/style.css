@@ -1081,3 +1081,93 @@ html { scroll-padding-top: var(--header-h); }
 .invite__photo--hall { object-position: 28% 30%; }
 .page-hero__img--tablet { object-position: 50% 25%; }
 .blog__yt-btn--hero { gap: 10px; }
+
+/* Публічна оферта поруч із цінами */
+.offer-note { margin: 0; font-size: 15px; color: #4A5163; }
+
+/* ---------- Сторінка 404 ---------- */
+.notfound { position: relative; overflow: hidden; }
+.notfound__code {
+  position: absolute;
+  right: -0.04em;
+  bottom: -0.2em;
+  margin: 0;
+  font-family: 'Geologica', sans-serif;
+  font-weight: 800;
+  font-size: clamp(160px, 30vw, 420px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: rgba(240, 138, 98, 0.14);
+  pointer-events: none;
+}
+.notfound .page-hero__inner { position: relative; z-index: 1; }
+
+.link-cards { display: flex; flex-wrap: wrap; gap: 20px; }
+.link-card,
+.link-card:hover {
+  flex: 1 1 160px;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 28px 28px 56px;
+  border-radius: 24px;
+  background: #FFFFFF;
+  color: #1C2433;
+  text-decoration: none;
+}
+.link-card:hover { box-shadow: 0 14px 32px -20px rgba(28, 36, 51, 0.45); }
+.link-card__title { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; }
+.link-card__text { color: #4A5163; }
+.link-card__arrow { position: absolute; left: 28px; bottom: 22px; font-weight: 700; color: #C3261F; }
+.link-card:hover .link-card__title { color: #C3261F; }
+@media (max-width: 599px) {
+  .notfound .page-hero__inner { padding-bottom: 136px; }
+  .notfound__code { font-size: 150px; }
+}
+
+/* ---------- Політика конфіденційності ---------- */
+.legal__date { margin: 0; font-size: 14px; color: #C9D0DC; }
+.legal {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 72px 32px 96px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px 72px;
+}
+.legal__toc {
+  flex: 1 1 260px;
+  min-width: 0;
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.legal__toc-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #D3D8E0; }
+.legal__toc-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  border-bottom: 1px solid #D3D8E0;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.legal__body { flex: 3 1 560px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 40px; }
+.legal__section { display: flex; flex-direction: column; gap: 12px; }
+.legal__title { margin: 0; font-family: 'Geologica', sans-serif; font-weight: 700; font-size: clamp(22px, 2.2vw, 26px); line-height: 1.25; }
+.legal__section p { margin: 0; color: #333B4D; }
+.legal__section ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; color: #333B4D; }
+.legal__section a { font-weight: 600; }
+@media (max-width: 1023px) {
+  .legal__toc { position: static; }
+}
+@media (max-width: 599px) {
+  .legal { padding: 48px 24px 72px; }
+}
+/* Довгий заголовок першого екрана (одне довге слово не має вилазити на телефоні) */
+.page-hero--text .page-hero__title--long { font-size: clamp(30px, 6vw, 84px); overflow-wrap: break-word; }
