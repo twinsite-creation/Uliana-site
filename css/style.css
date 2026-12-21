@@ -865,10 +865,22 @@ html { scroll-padding-top: var(--header-h); }
 .contact-card--primary:hover { background: #C3261F; color: #FFFFFF; }
 .contact-card--outline,
 .contact-card--outline:hover { border: 1px solid #354157; color: #F6F3F1; }
-.contact-card__label { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-.contact-card__label--accent { color: #F08A62; }
 .contact-card__value { font-family: 'Geologica', sans-serif; font-weight: 700; font-size: 22px; }
-.contact-card__action { font-size: 15px; font-weight: 600; }
+.contact-card__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 14px;
+  padding: 0 16px;
+  border: 1.5px solid #F6F3F1;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+.contact-card--primary .contact-card__btn { background: #FFFFFF; border-color: #FFFFFF; color: #C3261F; }
+.contact-card--outline:hover .contact-card__btn { background: #F6F3F1; color: #1C2433; }
 
 /* ---------- Футер ---------- */
 .site-footer {
