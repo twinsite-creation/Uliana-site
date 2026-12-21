@@ -1228,3 +1228,34 @@ html { scroll-padding-top: var(--header-h); }
 }
 .review-card__name { font-weight: 700; }
 .review-card__meta { font-size: 14px; color: #5B6374; }
+
+/* ---------- Цифра в одному рядку із заголовком (усі екрани) ---------- */
+.service-card,
+.steps__item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: baseline;
+  gap: 12px;
+}
+.service-card__text,
+.steps__text { grid-column: 1 / -1; }
+.steps__title { margin: 0; }
+
+/* ---------- Кнопки: текст завжди по центру ---------- */
+.btn { justify-content: center; text-align: center; }
+
+/* Телефон: головні кнопки на всю ширину, мітки й переходи по центру */
+@media (max-width: 599px) {
+  .actions { flex-direction: column; align-self: stretch; }
+  .faq__head .btn { align-self: stretch; }
+  .help__cta { padding: 24px; }
+  .help__cta-text { flex: 1 1 100%; text-align: center; }
+  .help__cta-btn,
+  .help__cta-btn:hover { flex: 1 1 100%; padding: 0 12px; font-size: 16px; }
+  .jump { align-self: stretch; }
+  .jump__list,
+  .tags { justify-content: center; }
+  .requests .eyebrow { text-align: center; }
+  .requests__list .tags__item { text-align: center; }
+}
