@@ -1265,3 +1265,6 @@ html { scroll-padding-top: var(--header-h); }
   flex-basis: 100%;
   margin: 0;
 }
+
+/* Схований блок відгуків, поки немає текстів */
+.reviews[hidden] { display: none; }
