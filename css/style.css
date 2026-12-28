@@ -1259,3 +1259,9 @@ html { scroll-padding-top: var(--header-h); }
   .requests .eyebrow { text-align: center; }
   .requests__list .tags__item { text-align: center; }
 }
+
+/* Підпис розробника у футері: окремий рядок під основним текстом */
+.site-footer__credit {
+  flex-basis: 100%;
+  margin: 0;
+}
